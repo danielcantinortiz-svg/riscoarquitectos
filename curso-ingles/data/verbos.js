@@ -16,8 +16,7 @@ grupos: [
   "hit|golpear|hit|hit|The crisis hit the sector hard.|La crisis golpeó fuerte al sector.",
   "shut|cerrar|shut|shut|They shut the office in August.|Cerraron la oficina en agosto.",
   "hurt|doler, hacer daño|hurt|hurt|My back hurt after the visit.|Me dolía la espalda después de la visita.",
-  "read|leer|read|read|I read the report last night.|Leí el informe anoche.",
-  "beat|batir, ganar a|beat|beaten|We beat the deadline by a week.|Terminamos una semana antes del plazo."]
+  "read|leer|read|read|I read the report last night.|Leí el informe anoche."]
 },
 {
  t: "Pasado y participio iguales",
@@ -94,7 +93,8 @@ grupos: [
   "freeze|congelar(se)|froze|frozen|The project froze for a year.|El proyecto se paralizó un año.",
   "run|correr, dirigir (un negocio)|ran|run|He runs a small practice.|Lleva un estudio pequeño.",
   "become|convertirse en, llegar a ser|became|become|She became a partner in 2022.|Se hizo socia en 2022.",
-  "forgive|perdonar|forgave|forgiven|They forgave the delay.|Perdonaron el retraso."]
+  "forgive|perdonar|forgave|forgiven|They forgave the delay.|Perdonaron el retraso.",
+  "beat|batir, ganar a|beat|beaten|We beat the deadline by a week.|Terminamos una semana antes del plazo."]
 },
 {
  t: "Regulares de trabajo · arquitectura y negocios",
